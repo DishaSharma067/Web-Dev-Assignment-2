@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Weather Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌦️ Smart Weather Finder</h1>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter city name">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <button onclick="toggleMode()">🌙 Toggle Dark Mode</button>
+
+    <div id="result"></div>
+
+    <h3>Recent Searches</h3>
+    <ul id="history"></ul>
+    <button onclick="clearHistory()">Clear History</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
