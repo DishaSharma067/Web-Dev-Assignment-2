@@ -6,20 +6,40 @@
 </head>
 <body>
 
-    <h1>🌦️ Smart Weather Finder</h1>
+    <div class="container">
 
-    <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Enter city name">
-        <button id="searchBtn">Search</button>
+        <h1>🌦️ Smart Weather Finder</h1>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Enter city name">
+            <button id="searchBtn">🔍</button>
+        </div>
+
+        <!-- Dark Mode -->
+        <button class="toggle-btn" onclick="toggleMode()">🌙 Dark Mode</button>
+
+        <!-- Weather Card -->
+        <div id="result" class="card">
+            <p>Search a city to see weather</p>
+            <img src="${img}" />
+        </div>
+
+        <!-- Loader -->
+        <div id="loader" style="display:none;">⏳ Loading...</div>
+        <div class="spinner"></div>
+
+        <!-- Extra Weather Info -->
+        <div id="extra" class="extra-info"></div>
+
+        <!-- Search History -->
+        <div class="history-box">
+            <h3>Recent Searches</h3>
+            <ul id="history"></ul>
+            <button onclick="clearHistory()">Clear History</button>
+        </div>
+
     </div>
-
-    <button onclick="toggleMode()">🌙 Toggle Dark Mode</button>
-
-    <div id="result"></div>
-
-    <h3>Recent Searches</h3>
-    <ul id="history"></ul>
-    <button onclick="clearHistory()">Clear History</button>
 
     <script src="script.js"></script>
 
